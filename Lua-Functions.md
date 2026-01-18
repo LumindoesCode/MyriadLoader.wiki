@@ -1,7 +1,7 @@
 In order to access, modify, or include new functionality in your mods, you will have to use Lua Functions.
 This page contains all of the current included functions.
 
-### Accessing Data
+# Accessing Data
 ## **register_data(double dataType)** 
 Allows to register data from your mod into the Myriad Launcher. Must be used in order for the game to load new content. 
 
@@ -26,7 +26,7 @@ Allows to pass variables through a given gamemaker function and then call it.
 ## **call_game_function(string functionName, table arguments)**
 Allows to pass variables through a given Star of Providence function and then call it.
 
-### Musics & Sound
+# Musics & Sound
 ## **play_sound(double soundType, double volume)**
 Plays a given sound file at a given volume.
 
@@ -36,7 +36,7 @@ Plays a given sound file with the parameters pitch, gain and volume
 ## **play_music(double soundType)**
 Plays a given sound file and loops it once it reaches the end.
 
-### Graphics
+# Graphics
 ## **boss_message(double posX, double posY, string BossName)**
 Makes a boss title appear at a given position, displaying a given string.
 
