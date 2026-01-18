@@ -1,7 +1,7 @@
 There are several important notes on making your first MyriadLoader mod.
 
 Upon installing MyriadLoader, there will be some additional folders in your main Star of Providence folder.
-On Windows with Steam this is `C:\Program Files (x86)\Steam\steamapps\common\Star of Providence`
+On Windows with Steam the default path is `C:\Program Files (x86)\Steam\steamapps\common\Star of Providence`
 
 Enter the MyriadLoader folder, go into the Mods folder, and create a folder with the name of your mod.
 
