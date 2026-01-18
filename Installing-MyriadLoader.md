@@ -5,6 +5,7 @@ First off, install AurieInstaller.exe from the following link, then open it.
 
 You'll be met with the following image, keep `Allow C# mods` off and `Advanced mode` on, and press `Find my game!`
 <img width="453" height="213" alt="image" src="https://github.com/user-attachments/assets/15ed637c-824e-48e3-a39d-9ca34a0fc4c6" />
+
 Look for your Star of Providence.exe, located in the default installation folder.
 
 YYToolkit version **_must_** be V4.0.1, and press `Confirm Version`.
