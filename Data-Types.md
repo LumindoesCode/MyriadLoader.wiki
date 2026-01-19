@@ -56,7 +56,7 @@ dmg is passed as the amount of damage taken.
 Calls on custom bosses only.
 The given ID is not the boss itself, it is instead the intro object which handles spawn animations and text.
 
-### FUNCTION - BossBackground(obj, introObject) 
+### FUNCTION - BossBackground(obj introObject) 
 Similar to the BossIntro function.
 Can draw sprites as the background of the boss fight.
 
