@@ -11,6 +11,9 @@ Allows to get a gamemaker variable on an object, from the name of that variable.
 ## **set_var(obj, string variableName, object newValue)**
 Allows to set a gamemaker variable on an object, from the name of that variable.
 
+## **init_global(string variableName, var parameter)**
+Initializes a global variable within Star of Providence. If the variable was already initialized, it won't initialize it again.
+
 ## **get_global(string variableName)**
 Allows to get a global gamemaker variable from Star of Providence.
 
