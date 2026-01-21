@@ -1,7 +1,7 @@
 Unfortunately, installing MyriadLoader could be an involved or confusing process for some, this guide aims to walk you through installing the necessary components to mod Star of Providence.
 
-First off, install AurieInstaller.exe from the following link, then open it.
-[text](https://github.com/AurieFramework/Aurie/releases/tag/v2.0.0b)
+First off, install AurieInstaller.exe [from this provided link](https://github.com/AurieFramework/Aurie/releases/tag/v2.0.0b), then open it.
+
 
 You'll be met with the following image, keep `Allow C# mods` off and `Advanced mode` on, and press `Find my game!`
 <img width="453" height="213" alt="image" src="https://github.com/user-attachments/assets/15ed637c-824e-48e3-a39d-9ca34a0fc4c6" />
